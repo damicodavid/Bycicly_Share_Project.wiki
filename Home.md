@@ -1,4 +1,4 @@
-## **Welcome to Bicycle-Share analysis in Python!**
+# **Welcome to Bicycle-Share analysis in Python!**
 
 This is my first project as part of the last step of the _**Google Analytics Certificate**_ 
 
