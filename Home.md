@@ -142,28 +142,28 @@ concatenated_df.to_csv('Divvy_Trips_2019_Q4_and_2020_Q1', index=False)
 ``` 
 import pandas as pd
 
-df_c = pd.read_csv("Divvy_Trips_2019_Q4_and_2020_Q1.csv") 
+df = pd.read_csv("Divvy_Trips_2019_Q4_and_2020_Q1.csv") 
 
-df_c = df_c.drop_duplicates()
+df = df.drop_duplicates()
 
-df_c = df_c.fillna(value="not specified")
+df = df.fillna(value="not specified")
 
-print(df_c)
+print(df)
 
-df_c.to_csv('Divvy_Trips_2019_Q4_and_202_Q1_C', index=False)
+df.to_csv('Divvy_Trips_2019_Q4_and_2020_Q1_v1', index=False)
 ```
 
 8. Creation of new columns such as "ride length" and "weekday" for our following analysis:
 ```
 import pandas as pd
 
-df3= pd.read_csv("Divvy_Trips_2019_Q4_and_202_Q1_C") 
+df= pd.read_csv("Divvy_Trips_2019_Q4_and_2020_Q1_C") 
 
-df3['weekday'] = pd.to_datetime(df3['start_time']).dt.day_name()
+df['weekday'] = pd.to_datetime(df['start_time']).dt.day_name()
 
-df3['time_difference'] = pd.to_datetime(df3['end_time']) - pd.to_datetime(df3['start_time'])
+df['time_difference'] = pd.to_datetime(df['end_time']) - pd.to_datetime(df['start_time'])
 
-df3.to_csv('Divvy_Trips_2019_Q4_and_202_Q1_C_v2.csv', index=False)
+df.to_csv('Divvy_Trips_2019_Q4_and_2020_Q1_C_v2.csv', index=False)
 ```
 
 Now we have all the data we need to start to analyse and create our dashboards that we will tell our story about the dataset in order to address marketing requests.
