@@ -6,7 +6,7 @@
 
 ***
 
-## Scenario
+## 1.1 Scenario
 <img src="https://github.com/damicodavid/Bycicly_Share_Project/assets/156213397/304d2733-001c-4d5e-bcc8-334a94ace6d7" alt="drawing" width="200"/>
 
 In **2016**, _Cyclistic_ launched a successful bike-share offering. 
@@ -25,14 +25,14 @@ The basic approach was the flexibility of its pricing plans: single-ride passes,
 
 ***
 
-## Marketing goals
+## 1.2 Marketing goals
 1. How do annual members and casual riders use _Cyclistic_ bikes differently?
 2. What are the possible action in order to convert casual rider to annual memberships type?
 
 ***
 
 
-## Step-by-step Analysis 
+## 1.3 Step-by-step Analysis 
 
 We'll analyze quarter 2019 Q4 and 2020 Q1 data frame (6 months dataset) and we'll present the possible resolutions for the marketing dep.
 
@@ -202,7 +202,7 @@ After have been analyzed data we find out that casual riders are most likely usi
 
 
 ***
-## Visualization and Conclusions
+## 1.4 Visualization and Conclusions
 
 ![Dashboard_Cyclist](https://github.com/damicodavid/Bycicly_Share_Project/assets/156213397/e8adf448-faa8-4eae-9d7c-1d285ae4ea92)
 
