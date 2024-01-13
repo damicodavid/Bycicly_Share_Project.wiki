@@ -168,3 +168,22 @@ df.to_csv('Divvy_Trips_2019_Q4_and_2020_Q1_C_v2.csv', index=False)
 
 Now we have all the data we need to start to analyse and create our dashboards that we will tell our story about the dataset in order to address marketing requests.
 
+After have been analyzed data we find out that casual riders are most likely using more bicycle in the weekends and the average ride time is almost 4 times longer than the member one.
+
+
+![Dashboard_Cyclist](https://github.com/damicodavid/Bycicly_Share_Project/assets/156213397/e8adf448-faa8-4eae-9d7c-1d285ae4ea92)
+**INSIGHTS:**
+1. It seems casual riders use bicycle for leisure purpose and members as an alternative transports for daily activities (work,school...);
+2. 13.68 % of the total rides is made from casual customers that could be retained as members and increase total revenues;
+3. Average Age is lower for casual riders 36 vs 41 Years old for member one.
+
+**SOLUTIONS:**
+1. Increasing the percentage of members is possible through a well structured loyalty program;
+2. Proposed assigning unique rider ID numbers for in-depth analysis and ensure compliance with GDPR principles in data handling;
+3. Create a campaign to target younger clients to increase total revenue.
+
+
+
+
+
+
