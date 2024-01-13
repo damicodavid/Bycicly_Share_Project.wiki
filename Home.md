@@ -1,8 +1,9 @@
 # **Welcome to Bicycle-Share analysis in Python!**
 
-* Difficulty: Beginner/Intermediate level
-* Program Language: Python
-* Visualization Tool: Tableau 
+### *Characteristics:*
+* Difficulty: _Beginner/Intermediate level_
+* Program Language: _Python_
+* Visualization Tool: _Tableau_
 
 ***
 
