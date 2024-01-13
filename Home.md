@@ -1,13 +1,19 @@
 # **Welcome to Bicycle-Share analysis in Python!**
 
-This is my first project as part of the last step of the _**Google Analytics Certificate**_ 
+* Difficulty: Beginner/Intermediate level
+* Program Language: Python
+* Visualization Tool: Tableau 
+
+***
 
 ## Scenario
 <img src="https://github.com/damicodavid/Bycicly_Share_Project/assets/156213397/304d2733-001c-4d5e-bcc8-334a94ace6d7" alt="drawing" width="200"/>
 
-In **2016**, _Cyclistic_ launched a successful bike-share offering. Since then, the program has grown
+In **2016**, _Cyclistic_ launched a successful bike-share offering. 
+<br> Since then, the program has grown
 to a fleet of **5,824 bicycles** that are geotracked and locked into a network of 692 stations
-across **Chicago**. The bikes can be unlocked from one station and returned to any other station
+across **Chicago**. 
+<br>The bikes can be unlocked from one station and returned to any other station
 in the system anytime.
 
 The basic approach was the flexibility of its pricing plans: single-ride passes, full-day passes, and annual memberships:
@@ -17,9 +23,14 @@ The basic approach was the flexibility of its pricing plans: single-ride passes,
 
 **Cyclistic’s finance analysts have concluded that annual members are much more profitable than casual riders.**
 
+***
+
 ## Marketing goals
 1. How do annual members and casual riders use _Cyclistic_ bikes differently?
 2. What are the possible action in order to convert casual rider to annual memberships type?
+
+***
+
 
 ## Step-by-step Analysis 
 
@@ -32,6 +43,8 @@ We'll analyze quarter 2019 Q4 and 2020 Q1 data frame (6 months dataset) and we'l
 **3. Are there issues with bias or credibility in this data?** 
 
 **4. Does your data ROCCC (Reliable, Original, Comprehensive, Current, Cited)?**
+<br>
+<br>
 
 **After these preliminary phases we can go through the _Data overview process_:**
 
@@ -59,6 +72,8 @@ print(df2)
 ```
 we can notice that we have different name convetion for similar data that we'll have to rename so we can merge the two dataframe:
 ![image](https://github.com/damicodavid/Bycicly_Share_Project/assets/156213397/cb05e292-bf98-4403-b9bf-e8ebed549a48)
+<br>
+<br>
 
 **6. Check data type of each column**
 
@@ -71,9 +86,11 @@ data_type= df.dtypes
 
 print(data_type)
 ```
+<br>
+<br>
 
 **After these overview phases we can go through the _Data manipulation and cleaning process_:**
-
+<br>
 **7.Before cleaning it's essential to merge the two data-frames verifying that the column names is unique in both file:**
 ```
 import pandas as pd
@@ -86,6 +103,9 @@ print("Columns in df2:", df2.columns)
 ```
 we can notice that we have different columns names for data of the same category:
 ![image](https://github.com/damicodavid/Bycicly_Share_Project/assets/156213397/ccc0292e-ccd8-4668-832e-1e6d852d775f)
+<br>
+<br>
+<br>
 
 **8.Rename columns names of the second data-frame and replace value in df1 for user type in order to have standardized naming convention between the two dataset and save as a new files:**
 ```
@@ -123,7 +143,8 @@ df1.to_csv('Divvy_Trips_2019_Q4_renamed.csv', index=False)
 df2.to_csv('Divvy_Trips_2020_Q1_renamed.csv', index=False)
 ```
 File will be saved with a new name "oldnamefile_renamed"
-
+<br>
+<br>
 **9.Concat the two file in a unique dataset:**
 
 import pandas as pd
@@ -138,7 +159,8 @@ df1[column_to_convert] = df1[column_to_convert].astype('object')
 concatenated_df = pd.concat([df1, df2], axis=0)
 
 concatenated_df.to_csv('Divvy_Trips_2019_Q4_and_2020_Q1', index=False)
-
+<br>
+<br>
 **10. Remove any duplicates in the dataset and replace n/a values with "not specified" and then save:**
 
 ``` 
@@ -154,8 +176,11 @@ print(df)
 
 df.to_csv('Divvy_Trips_2019_Q4_and_2020_Q1_v1', index=False)
 ```
+<br>
+<br>
 
 **11. Creation of new columns such as "ride length" and "weekday" for our following analysis:**
+
 ```
 import pandas as pd
 
@@ -172,8 +197,15 @@ Now we have all the data we need to start to analyse and create our dashboards t
 
 After have been analyzed data we find out that casual riders are most likely using more bicycle in the weekends and the average ride time is almost 4 times longer than the member one.
 
+<br>
+<br>
+
+
+***
+## Visualization and Conclusions
 
 ![Dashboard_Cyclist](https://github.com/damicodavid/Bycicly_Share_Project/assets/156213397/e8adf448-faa8-4eae-9d7c-1d285ae4ea92)
+
 **INSIGHTS:**
 1. It seems casual riders use bicycle for leisure purpose and members as an alternative transports for daily activities (work,school...);
 2. 13.68 % of the total rides is made from casual customers that could be retained as members and increase total revenues;
